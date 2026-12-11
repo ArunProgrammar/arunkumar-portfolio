@@ -148,6 +148,7 @@ p {
   gap: 36px;
   align-items: center;
   padding-top: 56px;
+  padding-inline: 24px;
 }
 
 .eyebrow {
@@ -593,5 +594,9 @@ p {
   .hero,
   .section {
     padding: 48px 0;
+  }
+
+  .hero {
+    padding-inline: 24px;
   }
 }
