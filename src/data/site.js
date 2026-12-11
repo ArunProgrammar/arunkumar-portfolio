@@ -2,7 +2,7 @@
  * Personal details used across the site.
  * Update LINKEDIN_URL here — it is the only place the profile link is defined.
  */
-export const LINKEDIN_URL = "YOUR_LINKEDIN_PROFILE_URL";
+export const LINKEDIN_URL = "https://www.linkedin.com/in/arunkumar-k-95bb953a6";
 
 export const profile = {
   name: "Arunkumar K",
